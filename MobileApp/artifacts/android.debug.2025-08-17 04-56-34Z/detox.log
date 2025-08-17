@@ -1,0 +1,141 @@
+10:26:34.386 detox[28960] [90mi[39m Detected a deprecated "runnerConfig" property (string).
+10:26:34.388 detox[28960] [90mi[39m Detected a deprecated "testRunner" property (string).
+10:26:34.389 detox[28960] [90mi[39m Please migrate your Detox config according to the guide:
+https://wix.github.io/Detox/docs/guide/migration
+
+10:26:34.395 detox[28960] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug
+  data: {
+    "id": "403b769c-604d-c5c2-782a-68567e479024",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-17 04-56-34Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/config/jest.config.js",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-28960",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+10:26:34.443 detox[28960] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-28960
+10:26:34.449 detox[28960] [90mi[39m starting server on  /tmp/detox.primary-28960 
+10:26:34.449 detox[28960] [90mi[39m starting TLS server false
+10:26:34.449 detox[28960] [90mi[39m starting server as Unix || Windows Socket
+10:26:34.455 detox[28960] [90mi[39m Detox server listening on localhost:51189...
+10:26:34.462 detox[28960] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\403b769c-604d-c5c2-782a-68567e479024.detox.json
+10:26:34.464 detox[28960] [90mB[39m jest --config e2e/config/jest.config.js
+10:26:36.577 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:36.903 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:37.280 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:36.589 detox[24184] [90mi[39m 🚀 Detox E2E Test Setup: Environment initialized
+10:26:37.287 detox[24184] [90mi[39m 🚀 Detox E2E Test Setup: Environment initialized
+10:26:37.311 detox[24184] [90mi[39m 🏁 Detox E2E Test Setup: Tests completed
+10:26:36.624 detox[24184] [90mi[39m 🏁 Detox E2E Test Setup: Tests completed
+10:26:37.536 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:37.541 detox[24184] [90mi[39m 🚀 Detox E2E Test Setup: Environment initialized
+10:26:37.561 detox[24184] [90mi[39m 🏁 Detox E2E Test Setup: Tests completed
+10:26:37.772 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:37.820 detox[24184] [90mi[39m 🚀 Detox E2E Test Setup: Environment initialized
+10:26:37.833 detox[24184] [90mi[39m 🏁 Detox E2E Test Setup: Tests completed
+10:26:38.025 detox[24184] [90mi[39m ✅ Detox E2E Test Setup: Environment initialized with failure-only screenshots
+10:26:38.029 detox[24184] [90mi[39m 🚀 Detox E2E Test Setup: Environment initialized
+10:26:38.033 detox[24184] [90mi[39m 🏁 Detox E2E Test Setup: Tests completed
+10:26:38.183 detox[28960] [90mE[39m Command failed with exit code = 1:
+jest --config e2e/config/jest.config.js
+10:26:38.186 detox[28960] [90mi[39m Detox server has been closed gracefully
+10:26:38.188 detox[28960] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug

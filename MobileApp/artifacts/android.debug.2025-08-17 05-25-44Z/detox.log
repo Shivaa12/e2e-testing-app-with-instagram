@@ -1,0 +1,127 @@
+10:55:44.938 detox[20772] [90mi[39m Detected a deprecated "runnerConfig" property (string).
+10:55:44.941 detox[20772] [90mi[39m Detected a deprecated "testRunner" property (string).
+10:55:44.941 detox[20772] [90mi[39m Please migrate your Detox config according to the guide:
+https://wix.github.io/Detox/docs/guide/migration
+
+10:55:44.947 detox[20772] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testRunner jest --config e2e/jest.e2e.config.js --testNamePattern=Simple E2E Test
+  data: {
+    "id": "8414d539-38d6-f4a6-f4b2-16ce68ba797b",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-17 05-25-44Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/jest.e2e.config.js",
+          "testRunner": "jest",
+          "testNamePattern": "Simple E2E Test",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-20772",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+10:55:44.986 detox[20772] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-20772
+10:55:44.990 detox[20772] [90mi[39m starting server on  /tmp/detox.primary-20772 
+10:55:44.990 detox[20772] [90mi[39m starting TLS server false
+10:55:44.990 detox[20772] [90mi[39m starting server as Unix || Windows Socket
+10:55:44.996 detox[20772] [90mi[39m Detox server listening on localhost:54222...
+10:55:45.002 detox[20772] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\8414d539-38d6-f4a6-f4b2-16ce68ba797b.detox.json
+10:55:45.007 detox[20772] [90mB[39m jest --config e2e/jest.e2e.config.js --testRunner jest --testNamePattern "Simple E2E Test"
+10:55:46.120 detox[20772] [90mE[39m Command failed with exit code = 1:
+jest --config e2e/jest.e2e.config.js --testRunner jest --testNamePattern "Simple E2E Test"
+10:55:46.123 detox[20772] [90mi[39m Detox server has been closed gracefully
+10:55:46.125 detox[20772] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testRunner jest --config e2e/jest.e2e.config.js --testNamePattern=Simple E2E Test

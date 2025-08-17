@@ -1,0 +1,267 @@
+01:00:57.807 detox[24628] [90mi[39m Detected a deprecated "runnerConfig" property (string).
+01:00:57.810 detox[24628] [90mi[39m Detected a deprecated "testRunner" property (string).
+01:00:57.810 detox[24628] [90mi[39m Please migrate your Detox config according to the guide:
+https://wix.github.io/Detox/docs/guide/migration
+
+01:00:57.817 detox[24628] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug
+  data: {
+    "id": "a5a8ba7f-5272-7b6c-3572-6016acdb2419",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-16 19-30-57Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/config/jest.config.js",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-24628",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+01:00:57.857 detox[24628] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-24628
+01:00:57.863 detox[24628] [90mi[39m starting server on  /tmp/detox.primary-24628 
+01:00:57.863 detox[24628] [90mi[39m starting TLS server false
+01:00:57.863 detox[24628] [90mi[39m starting server as Unix || Windows Socket
+01:00:57.868 detox[24628] [90mi[39m Detox server listening on localhost:60742...
+01:00:57.874 detox[24628] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\a5a8ba7f-5272-7b6c-3572-6016acdb2419.detox.json
+01:00:57.876 detox[24628] [90mB[39m jest --config e2e/config/jest.config.js
+01:00:58.813 detox[28724] [90mi[39m Service path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + id 
+01:00:58.815 detox[28724] [90mi[39m requested connection to  primary-24628 /tmp/detox.primary-24628
+01:00:58.815 detox[28724] [90mi[39m Connecting client on Unix Socket : /tmp/detox.primary-24628
+01:00:58.816 detox[24628] [90mi[39m ## socket connection to server detected ##
+01:00:58.816 detox[28724] [90mi[39m retrying reset
+01:00:58.817 detox[28724] [90mi[39m dispatching event to  primary-24628 /tmp/detox.primary-24628  :  registerContext , { id: 'secondary-28724' }
+01:00:58.819 detox[24628] [90mi[39m received event of :  registerContext { id: 'secondary-28724' }
+01:00:58.819 detox[24628] [90mi[39m dispatching event to socket  :  registerContextDone {
+  testResults: [],
+  testSessionIndex: 0,
+  unsafe_earlyTeardown: undefined
+}
+01:00:58.821 detox[28724] [90mi[39m ## received events ##
+01:00:58.822 detox[28724] [90mi[39m detected event registerContextDone { testResults: [], testSessionIndex: 0 }
+01:01:00.753 detox[28724] [90mi[39m dispatching event to  primary-24628 /tmp/detox.primary-24628  :  reportTestResults , {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: undefined,
+      isPermanentFailure: false
+    }
+  ]
+}
+01:01:00.754 detox[24628] [90mi[39m received event of :  reportTestResults {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+01:01:00.755 detox[24628] [90mi[39m dispatching event to socket  :  reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+01:01:00.755 detox[24628] [90mi[39m broadcasting event to all known sockets listening to  \\.\pipe\tmp-detox.primary-24628  :   sessionStateUpdate {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+01:01:00.755 detox[28724] [90mi[39m ## received events ##
+01:01:00.756 detox[28724] [90mi[39m detected event reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      isPermanentFailure: false
+    }
+  ]
+}
+01:01:00.761 detox[28724] [90mi[39m connection closed primary-24628 /tmp/detox.primary-24628 0 tries remaining of 0
+01:01:00.762 detox[28724] [90mi[39m secondary-28724 exceeded connection rety amount of  or stopRetrying flag set.
+01:01:00.763 detox[24628] [90mi[39m socket disconnected secondary-28724
+01:01:00.873 detox[24628] [90mE[39m Command failed with exit code = 1:
+jest --config e2e/config/jest.config.js
+01:01:00.875 detox[24628] [90mi[39m Detox server has been closed gracefully
+01:01:00.877 detox[24628] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug

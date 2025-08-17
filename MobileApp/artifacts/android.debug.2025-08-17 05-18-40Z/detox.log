@@ -1,0 +1,120 @@
+10:48:40.601 detox[5696] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testNamePattern=Instagram Carousel Functionality
+  data: {
+    "id": "6c42b0e4-7d81-0225-4801-57fdf38ebad2",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-17 05-18-40Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "testNamePattern": "Instagram Carousel Functionality",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-5696",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+10:48:40.646 detox[5696] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-5696
+10:48:40.651 detox[5696] [90mi[39m starting server on  /tmp/detox.primary-5696 
+10:48:40.651 detox[5696] [90mi[39m starting TLS server false
+10:48:40.651 detox[5696] [90mi[39m starting server as Unix || Windows Socket
+10:48:40.655 detox[5696] [90mi[39m Detox server listening on localhost:53509...
+10:48:40.661 detox[5696] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\6c42b0e4-7d81-0225-4801-57fdf38ebad2.detox.json
+10:48:40.665 detox[5696] [90mB[39m jest --testNamePattern "Instagram Carousel Functionality"
+10:48:50.043 detox[5696] [90mE[39m Command failed with exit code = 1:
+jest --testNamePattern "Instagram Carousel Functionality"
+10:48:50.047 detox[5696] [90mi[39m Detox server has been closed gracefully
+10:48:50.049 detox[5696] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testNamePattern=Instagram Carousel Functionality

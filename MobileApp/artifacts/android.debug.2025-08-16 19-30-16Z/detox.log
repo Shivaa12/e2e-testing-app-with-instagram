@@ -1,0 +1,375 @@
+01:00:16.064 detox[27076] [90mi[39m Detected a deprecated "runnerConfig" property (string).
+01:00:16.066 detox[27076] [90mi[39m Detected a deprecated "testRunner" property (string).
+01:00:16.066 detox[27076] [90mi[39m Please migrate your Detox config according to the guide:
+https://wix.github.io/Detox/docs/guide/migration
+
+01:00:16.072 detox[27076] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug
+  data: {
+    "id": "a5a58fb0-89ea-6b3c-1add-51ecef299f32",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-16 19-30-16Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "config": "e2e/config/jest.config.js",
+          "--": []
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-27076",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+01:00:16.105 detox[27076] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-27076
+01:00:16.109 detox[27076] [90mi[39m starting server on  /tmp/detox.primary-27076 
+01:00:16.109 detox[27076] [90mi[39m starting TLS server false
+01:00:16.109 detox[27076] [90mi[39m starting server as Unix || Windows Socket
+01:00:16.114 detox[27076] [90mi[39m Detox server listening on localhost:60730...
+01:00:16.119 detox[27076] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\a5a58fb0-89ea-6b3c-1add-51ecef299f32.detox.json
+01:00:16.122 detox[27076] [90mB[39m jest --config e2e/config/jest.config.js
+01:00:17.039 detox[29424] [90mi[39m Service path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + id 
+01:00:17.041 detox[29424] [90mi[39m requested connection to  primary-27076 /tmp/detox.primary-27076
+01:00:17.041 detox[29424] [90mi[39m Connecting client on Unix Socket : /tmp/detox.primary-27076
+01:00:17.043 detox[27076] [90mi[39m ## socket connection to server detected ##
+01:00:17.043 detox[29424] [90mi[39m retrying reset
+01:00:17.043 detox[29424] [90mi[39m dispatching event to  primary-27076 /tmp/detox.primary-27076  :  registerContext , { id: 'secondary-29424' }
+01:00:17.045 detox[27076] [90mi[39m received event of :  registerContext { id: 'secondary-29424' }
+01:00:17.045 detox[27076] [90mi[39m dispatching event to socket  :  registerContextDone {
+  testResults: [],
+  testSessionIndex: 0,
+  unsafe_earlyTeardown: undefined
+}
+01:00:17.045 detox[29424] [90mi[39m ## received events ##
+01:00:17.046 detox[29424] [90mi[39m detected event registerContextDone { testResults: [], testSessionIndex: 0 }
+01:00:18.429 detox[29424] [90mi[39m dispatching event to  primary-27076 /tmp/detox.primary-27076  :  reportTestResults , {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: DetoxRuntimeError: Detox worker instance has not been installed in this context (DetoxSecondaryContext).
+      
+      HINT: If you are using Detox with Jest according to the latest guide, please report this issue on our GitHub tracker:
+      https://github.com/wix/Detox/issues
+      Otherwise, make sure you call detox.installWorker() beforehand.
+          at DetoxSecondaryContext.get [worker] (C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:135:13)
+          at C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:78:45
+          at getter (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:10:24)
+          at Object.get (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:21:22)
+          at Object.extend (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\e2e\config\setup.js:34:8)
+          at Runtime._execModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1439:24)
+          at Runtime._loadModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1022:12)
+          at Runtime.requireModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:882:12)
+          at jestAdapter (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:70:15)
+          at processTicksAndRejections (node:internal/process/task_queues:105:5)
+          at runTestInternal (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:367:16)
+          at runTest (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:444:34),
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: DetoxRuntimeError: Detox worker instance has not been installed in this context (DetoxSecondaryContext).
+      
+      HINT: If you are using Detox with Jest according to the latest guide, please report this issue on our GitHub tracker:
+      https://github.com/wix/Detox/issues
+      Otherwise, make sure you call detox.installWorker() beforehand.
+          at DetoxSecondaryContext.get [worker] (C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:135:13)
+          at C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:78:45
+          at getter (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:10:24)
+          at Object.get (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:21:22)
+          at Object.extend (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\e2e\config\setup.js:34:8)
+          at Runtime._execModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1439:24)
+          at Runtime._loadModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1022:12)
+          at Runtime.requireModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:882:12)
+          at jestAdapter (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:70:15)
+          at processTicksAndRejections (node:internal/process/task_queues:105:5)
+          at runTestInternal (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:367:16)
+          at runTest (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:444:34),
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: DetoxRuntimeError: Detox worker instance has not been installed in this context (DetoxSecondaryContext).
+      
+      HINT: If you are using Detox with Jest according to the latest guide, please report this issue on our GitHub tracker:
+      https://github.com/wix/Detox/issues
+      Otherwise, make sure you call detox.installWorker() beforehand.
+          at DetoxSecondaryContext.get [worker] (C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:135:13)
+          at C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:78:45
+          at getter (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:10:24)
+          at Object.get (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:21:22)
+          at Object.extend (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\e2e\config\setup.js:34:8)
+          at Runtime._execModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1439:24)
+          at Runtime._loadModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1022:12)
+          at Runtime.requireModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:882:12)
+          at jestAdapter (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:70:15)
+          at processTicksAndRejections (node:internal/process/task_queues:105:5)
+          at runTestInternal (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:367:16)
+          at runTest (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:444:34),
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: DetoxRuntimeError: Detox worker instance has not been installed in this context (DetoxSecondaryContext).
+      
+      HINT: If you are using Detox with Jest according to the latest guide, please report this issue on our GitHub tracker:
+      https://github.com/wix/Detox/issues
+      Otherwise, make sure you call detox.installWorker() beforehand.
+          at DetoxSecondaryContext.get [worker] (C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:135:13)
+          at C:\Users\shiva\node_modules\detox\src\realms\DetoxContext.js:78:45
+          at getter (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:10:24)
+          at Object.get (C:\Users\shiva\node_modules\funpermaproxy\lib\permaproxy.js:21:22)
+          at Object.extend (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\e2e\config\setup.js:34:8)
+          at Runtime._execModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1439:24)
+          at Runtime._loadModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:1022:12)
+          at Runtime.requireModule (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runtime\build\index.js:882:12)
+          at jestAdapter (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:70:15)
+          at processTicksAndRejections (node:internal/process/task_queues:105:5)
+          at runTestInternal (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:367:16)
+          at runTest (C:\Users\shiva\.micromamba\Desktop\mobile app\MobileApp\node_modules\jest-runner\build\runTest.js:444:34),
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.432 detox[27076] [90mi[39m received event of :  reportTestResults {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.433 detox[27076] [90mi[39m dispatching event to socket  :  reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.434 detox[27076] [90mi[39m broadcasting event to all known sockets listening to  \\.\pipe\tmp-detox.primary-27076  :   sessionStateUpdate {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.435 detox[29424] [90mi[39m ## received events ##
+01:00:18.435 detox[29424] [90mi[39m detected event reportTestResultsDone {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.435 detox[29424] [90mi[39m detected event sessionStateUpdate {
+  testResults: [
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\user-flow.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\instagram-carousel.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\navigation.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    },
+    {
+      success: false,
+      testFilePath: 'C:\\Users\\shiva\\.micromamba\\Desktop\\mobile app\\MobileApp\\e2e\\tests\\app-launch.test.js',
+      testExecError: { name: 'DetoxRuntimeError' },
+      isPermanentFailure: false
+    }
+  ]
+}
+01:00:18.441 detox[29424] [90mi[39m connection closed primary-27076 /tmp/detox.primary-27076 0 tries remaining of 0
+01:00:18.441 detox[29424] [90mi[39m secondary-29424 exceeded connection rety amount of  or stopRetrying flag set.
+01:00:18.443 detox[27076] [90mi[39m socket disconnected secondary-29424
+01:00:18.469 detox[27076] [90mE[39m Command failed with exit code = 1:
+jest --config e2e/config/jest.config.js
+01:00:18.471 detox[27076] [90mi[39m Detox server has been closed gracefully
+01:00:18.474 detox[27076] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug

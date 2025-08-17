@@ -1,0 +1,123 @@
+10:50:11.853 detox[3788] [90mB[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testRunner jest -- --config e2e/config/jest.config.js
+  data: {
+    "id": "8e335fea-6727-96e0-51a3-3316d80b8d30",
+    "detoxConfig": {
+      "configurationName": "android.debug",
+      "apps": {
+        "default": {
+          "type": "android.apk",
+          "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      },
+      "artifacts": {
+        "rootDir": "artifacts\\android.debug.2025-08-17 05-20-11Z",
+        "plugins": {
+          "log": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "screenshot": {
+            "enabled": true,
+            "shouldTakeAutomaticSnapshots": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "video": {
+            "enabled": true,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "instruments": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          },
+          "uiHierarchy": {
+            "enabled": false,
+            "keepOnlyFailedTestsArtifacts": false
+          }
+        }
+      },
+      "behavior": {
+        "init": {
+          "keepLockFile": false,
+          "reinstallApp": true,
+          "exposeGlobals": true
+        },
+        "cleanup": {
+          "shutdownDevice": false
+        },
+        "launchApp": "auto"
+      },
+      "cli": {
+        "configuration": "android.debug",
+        "start": true
+      },
+      "commands": [
+        {
+          "appName": "default",
+          "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+        }
+      ],
+      "device": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      },
+      "logger": {
+        "level": "info",
+        "overrideConsole": true,
+        "options": {
+          "showLoggerName": true,
+          "showPid": true,
+          "showLevel": false,
+          "showMetadata": false,
+          "basepath": "C:\\Users\\shiva\\node_modules\\detox\\src",
+          "prefixers": {},
+          "stringifiers": {}
+        }
+      },
+      "testRunner": {
+        "retries": 0,
+        "forwardEnv": false,
+        "detached": false,
+        "bail": false,
+        "noRetryArgs": [
+          "shard"
+        ],
+        "jest": {
+          "setupTimeout": 300000,
+          "teardownTimeout": 30000,
+          "retryAfterCircusRetries": false,
+          "reportWorkerAssign": true
+        },
+        "args": {
+          "$0": "jest",
+          "_": [],
+          "testRunner": "jest",
+          "--": [
+            "--config",
+            "e2e/config/jest.config.js"
+          ]
+        }
+      },
+      "session": {
+        "autoStart": true,
+        "debugSynchronization": 10000
+      }
+    },
+    "detoxIPCServer": "primary-3788",
+    "testResults": [],
+    "testSessionIndex": 0,
+    "workersCount": 0
+  }
+10:50:11.894 detox[3788] [90mi[39m Server path not specified, so defaulting to ipc.config.socketRoot + ipc.config.appspace + ipc.config.id /tmp/detox.primary-3788
+10:50:11.898 detox[3788] [90mi[39m starting server on  /tmp/detox.primary-3788 
+10:50:11.898 detox[3788] [90mi[39m starting TLS server false
+10:50:11.899 detox[3788] [90mi[39m starting server as Unix || Windows Socket
+10:50:11.904 detox[3788] [90mi[39m Detox server listening on localhost:53677...
+10:50:11.909 detox[3788] [90mi[39m Serialized the session state at: C:\Users\shiva\AppData\Local\Temp\8e335fea-6727-96e0-51a3-3316d80b8d30.detox.json
+10:50:11.915 detox[3788] [90mB[39m jest --testRunner jest --config e2e/config/jest.config.js
+10:50:13.033 detox[3788] [90mE[39m Command failed with exit code = 1:
+jest --testRunner jest --config e2e/config/jest.config.js
+10:50:13.036 detox[3788] [90mi[39m Detox server has been closed gracefully
+10:50:13.038 detox[3788] [90mE[39m ..\..\..\..\node_modules\detox\local-cli\cli.js test --configuration android.debug --testRunner jest -- --config e2e/config/jest.config.js

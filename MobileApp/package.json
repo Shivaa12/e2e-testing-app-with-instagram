@@ -1,0 +1,150 @@
+{
+  "name": "MobileApp",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "start": "react-native start",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:e2e:android": "detox test --configuration android.debug",
+    "test:e2e:android:release": "detox test --configuration android.release",
+    "test:e2e:ios": "detox test --configuration ios.debug",
+    "test:e2e:ios:release": "detox test --configuration ios.release",
+    "test:e2e:suite": "detox test --configuration",
+    "build:android:debug": "cd android && ./gradlew assembleDebug",
+    "build:android:release": "cd android && ./gradlew assembleRelease",
+    "build:ios:debug": "cd ios && xcodebuild -workspace MobileApp.xcworkspace -scheme MobileApp -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' -derivedDataPath build",
+    "build:ios:release": "cd ios && xcodebuild -workspace MobileApp.xcworkspace -scheme MobileApp -configuration Release -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' -derivedDataPath build",
+    "detox:build:android": "detox build --configuration android.debug",
+    "detox:build:ios": "detox build --configuration ios.debug",
+    "detox:clean": "detox clean",
+    "detox:doctor": "detox doctor",
+    "e2e:setup": "npm run detox:doctor && npm run detox:clean",
+    "e2e:android:setup": "npm run build:android:debug && npm run detox:build:android",
+    "e2e:ios:setup": "npm run build:ios:debug && npm run detox:build:ios",
+    "e2e:test": "detox test --configuration android.debug",
+    "e2e:test:ios": "detox test --configuration ios.debug",
+    "e2e:test:only": "detox test --configuration android.debug --testRunner jest -- --config e2e/jest.e2e.config.js"
+  },
+  "dependencies": {
+    "@types/react-native-snap-carousel": "^3.8.11",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "react": "18.2.0",
+    "react-native": "0.72.6",
+    "react-native-snap-carousel": "^4.0.0-beta.6",
+    "react-native-vector-icons": "^10.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/runtime": "^7.20.0",
+    "@react-native/babel-preset": "^0.73.18",
+    "@react-native/eslint-config": "^0.72.2",
+    "@react-native/metro-config": "^0.72.11",
+    "@react-native/typescript-config": "^0.73.1",
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^13.2.2",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^18.0.24",
+    "@types/react-test-renderer": "^18.0.0",
+    "babel-jest": "^29.2.1",
+    "concurrently": "^8.2.2",
+    "eslint": "^8.19.0",
+    "jest": "^29.2.1",
+    "prettier": "^2.4.1",
+    "react-test-renderer": "18.2.0",
+    "supertest": "^7.1.4",
+    "typescript": "4.8.4",
+    "detox": "^20.17.0",
+
+    "jest-circus": "^29.7.0",
+    "jest-environment-node": "^29.7.0",
+    "allure-commandline": "^2.24.1"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">=8"
+  },
+  "detox": {
+    "testRunner": "jest",
+    "runnerConfig": {
+      "args": {
+        "config": "e2e/jest.e2e.config.js"
+      }
+    },
+    "apps": {
+      "android.debug": {
+        "type": "android.apk",
+        "binaryPath": "android/app/build/outputs/apk/debug/app-debug.apk",
+        "build": "cd android && gradlew.bat assembleDebug assembleAndroidTest -DtestBuildType=debug"
+      },
+      "android.release": {
+        "type": "android.apk",
+        "binaryPath": "android/app/build/outputs/apk/release/app-release.apk",
+        "build": "cd android && gradlew.bat assembleRelease assembleAndroidTest -DtestBuildType=release"
+      }
+    },
+    "devices": {
+      "emulator": {
+        "type": "android.emulator",
+        "device": {
+          "avdName": "Pixel_7_API_34"
+        }
+      }
+    },
+    "configurations": {
+      "ios.debug": {
+        "type": "ios.simulator",
+        "binaryPath": "ios/build/Build/Products/Debug-iphonesimulator/MobileApp.app",
+        "build": "xcodebuild -workspace ios/MobileApp.xcworkspace -scheme MobileApp -configuration Debug -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' -derivedDataPath ios/build",
+        "device": {
+          "type": "iPhone 15",
+          "os": "latest"
+        }
+      },
+      "ios.release": {
+        "type": "ios.simulator",
+        "binaryPath": "ios/build/Build/Products/Release-iphonesimulator/MobileApp.app",
+        "build": "xcodebuild -workspace ios/MobileApp.xcworkspace -scheme MobileApp -configuration Release -destination 'platform=iOS Simulator,name=iPhone 15,OS=latest' -derivedDataPath ios/build",
+        "device": {
+          "type": "iPhone 15",
+          "os": "latest"
+        }
+      },
+      "android.debug": {
+        "device": "emulator",
+        "app": "android.debug"
+      },
+      "android.release": {
+        "device": "emulator",
+        "app": "android.release"
+      }
+    },
+    "artifacts": {
+      "plugins": {
+        "screenshot": {
+          "enabled": true,
+          "shouldTakeAutomaticSnapshots": true,
+          "keepOnlyFailedTestsArtifacts": false
+        },
+        "video": {
+          "enabled": true,
+          "keepOnlyFailedTestsArtifacts": false
+        },
+        "log": {
+          "enabled": true,
+          "keepOnlyFailedTestsArtifacts": false
+        }
+      }
+    }
+  }
+}
